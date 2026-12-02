@@ -13,5 +13,6 @@ Take a screenshot that shows the integration request and the Lambda function it 
 Name the Lambda function from your screenshot. Why did Chalice create this function instead of using `book-analyzer-dev-analyze_new_book` from Lab 07?
 
 **Your answer:**
-
+book-analyzer-dev
+Chalice created this function instead of using book-analyzer-dev-analyze_new_book because the API gateway is what sends the event to the lambda function and returns responses from the running app.py. The other, book-analyzer-dev-analyze_new_book, is a function for adding books that is run once the books are added to the s3 bucket, as the book-analyzer-dev-analyze_new_book function connects to the s3 bucket, which is run in app.py but reads the analyze_book function from analyze.py.
 ...
